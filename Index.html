@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DKS Stores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Store</h1>
+
+    <input type="text" id="search" placeholder="Search products...">
+
+    <select id="categoryFilter">
+        <option value="all">All</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+        <option value="books">Books</option>
+        <option value="Mobiles">Mobiles</option>
+    </select>
+
+    <button onclick="openCart()">🛒 Cart (<span id="cartCount">0</span>)</button>
+</header>
+
+<main>
+    <div id="productContainer"></div>
+</main>
+
+<!-- CART MODAL -->
+<div id="cartModal" class="modal">
+    <div class="cart">
+        <h2>Your Cart</h2>
+        <div id="cartItems"></div>
+
+        <h3 id="totalPrice">Total: ₹0</h3>
+
+        <button onclick="closeCart()">Close</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
